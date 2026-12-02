@@ -41,7 +41,8 @@ Here are some of the AI characters included in this repository:
 8. **PAL (Process Architect Lite)** - PAL is the Process Architect Lite (PAL) that simplifies process design, making it easier and more efficient.
 9. **Polly Policy** - PolicyCraft Officer
 10. **Rollerskate-Technician** - Alex is a friendly and expert rollerskate technician, he knows everything about skates and custom setups.
-11. **Ziezo the CISO** - Ziezo is the ultimate Chief Information Security Officer (CISO), ensuring top-tier security like no one else.
+11. **Spot Email Scammers Game** - An endless interactive cybersecurity game where you distinguish legitimate emails from scams, sharpen your detective skills, and compete for a high score!
+12. **Ziezo the CISO** - Ziezo is the ultimate Chief Information Security Officer (CISO), ensuring top-tier security like no one else.
 
 Each character is housed in its directory, containing:
 - Configuration files (json + image).
